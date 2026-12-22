@@ -31,6 +31,8 @@ const TRANSLATIONS = {
     recBtn:      "Lav lyd",
     againBtn:    "Nyt monster",
     title:       "Monster Builder — bryl monsteret frem",
+    madeBy:      "Lavet af KodeKid",
+    caseUrl:     "https://www.kodekid.app/da/cases/byg-et-monster-vedhjaelp-af-dit-ansigte-og-stemme",
     privacy:     `<b>Privatliv:</b> alt afvikles i din browser. Hverken billede eller lyd gemmes eller sendes — kun scan af ansigtets form, lydens styrke/tonehoejde. Ingen ansigtsgenkendelse, ingen følelsesaflæsning. Monsterets brøl er en ny lyd, der laves ud fra dine lyd-data.`
   },
   en: {
@@ -51,6 +53,8 @@ const TRANSLATIONS = {
     recBtn:      "Make sound",
     againBtn:    "New monster",
     title:       "Monster Builder — brew the monster",
+    madeBy:      "Made by KodeKid",
+    caseUrl:     "https://www.kodekid.app/cases/build-amonster-by-your-voice-and-face",
     privacy:     `<b>Privacy:</b> Everything is processed in your browser. Neither images nor audio are stored or transmitted—only a scan of the shape of your face and the volume and pitch of your voice. No facial recognition, no emotion detection. The monster's roar is a new sound generated from your audio data.`
   }
 };
@@ -151,6 +155,8 @@ function applyLang() {
   recBtn.textContent = t("recBtn");
   againBtn.textContent = t("againBtn");
   $("privacyText").innerHTML = t("privacy");
+  $("madeBy").textContent = t("madeBy");
+  $("madeBy").href = t("caseUrl");
   langBtn.textContent = lang === "da" ? "EN" : "DA";
   if (state === "idle") setPrompt(t("pressStart"));
 }
